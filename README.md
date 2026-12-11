@@ -17,7 +17,7 @@ I learn best by working through the math and logic behind how a circuit behaves,
 - **Programming:** C++, MATLAB
 
 #### Projects
-- **[32-Bit Configurable Timer Module](BURAYA_REPO_LINKI)** *(In Progress)*  
+- **[32-Bit Configurable Timer Module](https://github.com/Berkin-Gulay/verilog-32bit-timer)** *(In Progress)*  
   32-bit hardware timer written from scratch in Verilog with a programmable prescaler, auto-reload, up/down counting modes, and event counter registers. Verified via behavioral simulation in Vivado.
 
 - **[FPGA Retro Music Box (Tang Nano 9K)](https://github.com/Berkin-Gulay/fpga-retro-music-box)**  
