@@ -7,9 +7,9 @@ I learn best by working through the math and logic behind how a circuit behaves,
 ---
 
 #### What I'm Working On
--Writing synthesizable **Verilog** modules and running behavioral simulations in **Vivado** while preparing to join YTÜ's **TEKNOFEST** chip design team.
+- Writing synthesizable **Verilog** modules and running behavioral simulations in **Vivado** while preparing to join YTÜ's **TEKNOFEST** chip design team.
 - Running SPICE simulations (transient analysis, Bode plots) in **OrCAD** and **LTspice**, and verifying circuits on the bench with an oscilloscope and DC power supply.
--Developing a solid foundation in both **RTL** and **Analog/Mixed-Signal** IC design to keep both paths open in semiconductor engineering.
+- Developing a solid foundation in both **RTL** and **Analog/Mixed-Signal** IC design to keep both paths open in semiconductor engineering.
 
 #### Tools & Tech
 - **EDA & Simulation:** OrCAD Capture (PSpice), OrCAD X Professional Plus, LTspice, Xilinx Vivado, GOWIN EDA
@@ -17,7 +17,7 @@ I learn best by working through the math and logic behind how a circuit behaves,
 - **Programming:** C++, MATLAB
 
 #### Projects
-- **[32-Bit Configurable Timer Module](https://github.com/Berkin-Gulay/verilog-32bit-timer)** *(In Progress)*  
+- **[32-Bit Configurable Timer Module](https://github.com/Berkin-Gulay/verilog-32bit-timer)** 
   32-bit hardware timer written from scratch in Verilog with a programmable prescaler, auto-reload, up/down counting modes, and event counter registers. Verified via behavioral simulation in Vivado.
 
 - **[FPGA Retro Music Box (Tang Nano 9K)](https://github.com/Berkin-Gulay/fpga-retro-music-box)**  
