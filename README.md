@@ -20,7 +20,7 @@ I learn best by working through the math and logic behind how a circuit behaves,
 - **[32-Bit Configurable Timer Module](BURAYA_REPO_LINKI)** *(In Progress)*  
   32-bit hardware timer written from scratch in Verilog with a programmable prescaler, auto-reload, up/down counting modes, and event counter registers. Verified via behavioral simulation in Vivado.
 
-- **[FPGA Retro Music Box (Tang Nano 9K)](BURAYA_REPO_LINKI)**  
+- **[FPGA Retro Music Box (Tang Nano 9K)](https://github.com/Berkin-Gulay/fpga-retro-music-box)**  
   Standalone rechargeable 8-bit melody box built around a Sipeed Tang Nano 9K FPGA and a piezo buzzer. Used AI assistance to generate the initial Verilog code while focusing on understanding the hardware architecture (frequency dividers and ROM-based note lookup) and handling the full physical build—soldering the circuit, integrating the 3.7V Li-Po battery, TP4056 charging/protection module, and 5V DC-DC boost converter, and debugging the bitstream in GOWIN EDA.
 
 ---
